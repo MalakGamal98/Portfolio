@@ -7,11 +7,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        linen: '#EFE9E3',
-        rosewood: '#CFA2A5',
-        clay: '#9F7A76',
-        mocha: '#6E5952',
-        mochaDark: '#2E2422',
+        linen: '#D4EFF8',
+        rosewood: '#4FB3D1',
+        clay: '#2E6DA4',
+        mocha: '#0A0A5C',
+        mochaDark: '#040424',
       },
       fontFamily: {
         display: ['"Playfair Display"', 'serif'],

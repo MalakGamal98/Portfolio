@@ -15,7 +15,7 @@ export const skills: Skill[] = [
     level: 90,
   },
   {
-    name: "JavaScript (Basic to Intermediate)",
+    name: "JavaScript",
     category: "technical",
     icon: FaJs,
     level: 85,

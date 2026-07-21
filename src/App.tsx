@@ -12,7 +12,6 @@ import {
   FaLinkedin, 
   FaInstagram,
   FaMapMarkerAlt, 
-  FaGraduationCap, 
   FaPhone,
   FaExternalLinkAlt,
   FaSun,
@@ -558,7 +557,7 @@ function App() {
           </div>
 
           {/* Statistical Counters */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-6 max-w-2xl mx-auto w-full">
             <motion.div
               variants={itemVariants}
               className="bg-white/45 backdrop-blur-sm border border-clay/10 dark:bg-mocha/15 dark:border-linen/10 rounded-2xl p-6 flex flex-col items-center justify-center text-center shadow-sm"
@@ -568,18 +567,6 @@ function App() {
               </span>
               <span className="font-body text-sm font-medium text-mocha dark:text-linen mt-2">
                 Projects Completed
-              </span>
-            </motion.div>
-
-            <motion.div
-              variants={itemVariants}
-              className="bg-white/45 backdrop-blur-sm border border-clay/10 dark:bg-mocha/15 dark:border-linen/10 rounded-2xl p-6 flex flex-col items-center justify-center text-center shadow-sm"
-            >
-              <span className="font-display font-bold text-4xl md:text-5xl text-rosewood">
-                <CountUp end={personalInfo.graduationYear} shouldReduceMotion={shouldReduceMotion} />
-              </span>
-              <span className="font-body text-sm font-medium text-mocha dark:text-linen mt-2">
-                Expected Graduation
               </span>
             </motion.div>
 
@@ -750,10 +737,10 @@ function App() {
                 </h3>
               </div>
               <p className="font-body text-base text-clay dark:text-linen/80">
-                Pursuing a degree as a <strong className="text-mocha dark:text-linen">{personalInfo.title}</strong>, expected graduation in {personalInfo.graduationYear}.
+                Pursuing a degree as a <strong className="text-mocha dark:text-linen">{personalInfo.title}</strong>.
               </p>
               <div className="flex items-center gap-2 text-sm text-clay dark:text-linen/60">
-                <FaGraduationCap className="text-rosewood" /> Class of {personalInfo.graduationYear} | <FaMapMarkerAlt className="text-rosewood" /> {personalInfo.location}
+                <FaMapMarkerAlt className="text-rosewood" /> {personalInfo.location}
               </div>
             </div>
             <div className="flex flex-wrap gap-4 self-stretch md:self-auto justify-center">
