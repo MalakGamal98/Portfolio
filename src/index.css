@@ -1,8 +1,14 @@
 @import "tailwindcss";
 @config "../tailwind.config.js";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+html {
+  scroll-behavior: smooth;
+}
+
 @layer base {
   body {
-    @apply bg-linen text-mocha font-body antialiased;
+    @apply bg-linen text-mocha dark:bg-mochaDark dark:text-linen font-body antialiased transition-colors duration-300;
   }
 }

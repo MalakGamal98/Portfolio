@@ -11,6 +11,7 @@ export default {
         rosewood: '#CFA2A5',
         clay: '#9F7A76',
         mocha: '#6E5952',
+        mochaDark: '#2E2422',
       },
       fontFamily: {
         display: ['"Playfair Display"', 'serif'],

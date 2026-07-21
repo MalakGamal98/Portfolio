@@ -16,6 +16,7 @@ export interface Skill {
   name: string;
   category: 'technical' | 'tools';
   icon: IconType;
+  level: number;
 }
 
 export interface Project {
