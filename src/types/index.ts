@@ -36,3 +36,9 @@ export interface ContactFormData {
   email: string;
   message: string;
 }
+
+export interface CareerPhase {
+  phase: string;
+  timeframe: string;
+  tasks: string[];
+}

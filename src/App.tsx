@@ -22,6 +22,7 @@ import emailjs from '@emailjs/browser';
 import { personalInfo } from './data/personalInfo';
 import { skills } from './data/skills';
 import { projects } from './data/projects';
+import { careerPath } from './data/careerPath';
 import { useDarkMode } from './hooks/useDarkMode';
 
 // Zod Schema for contact form validation
@@ -761,6 +762,38 @@ function App() {
               >
                 View CV
               </motion.button>
+            </div>
+          </motion.div>
+
+          {/* Career Path Timeline */}
+          <motion.div 
+            variants={itemVariants}
+            className="bg-white/45 backdrop-blur-sm border border-clay/10 dark:bg-mocha/15 dark:border-linen/10 rounded-3xl p-8 flex flex-col gap-6 shadow-md"
+          >
+            <h3 className="font-display font-bold text-xl text-mocha dark:text-linen border-l-4 border-rosewood pl-3">
+              Academic & Professional Path
+            </h3>
+            <div className="relative border-l border-clay/30 dark:border-linen/20 ml-4 pl-6 flex flex-col gap-8">
+              {careerPath.map((item, idx) => (
+                <div key={idx} className="relative">
+                  <div className="absolute -left-[33px] top-1.5 w-4 h-4 rounded-full bg-rosewood border-4 border-linen dark:border-mochaDark shadow" />
+                  <div className="flex flex-col gap-2">
+                    <div className="flex flex-wrap items-baseline gap-2">
+                      <span className="font-mono text-xs font-bold text-rosewood bg-rosewood/10 dark:bg-rosewood/20 px-2 py-0.5 rounded-md">
+                        {item.timeframe}
+                      </span>
+                      <h4 className="font-display font-semibold text-lg text-mocha dark:text-linen">
+                        {item.phase}
+                      </h4>
+                    </div>
+                    <ul className="list-disc pl-5 text-sm text-clay dark:text-linen/80 flex flex-col gap-1.5">
+                      {item.tasks.map((task, taskIdx) => (
+                        <li key={taskIdx}>{task}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              ))}
             </div>
           </motion.div>
         </motion.section>
