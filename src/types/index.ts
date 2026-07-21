@@ -10,6 +10,10 @@ export interface PersonalInfo {
   graduationYear: number;
   github: string;
   linkedin: string;
+  resumeUrl: string;
+  academicYear: string;
+  englishLevel: string;
+  instagram?: string;
 }
 
 export interface Skill {
@@ -28,5 +32,7 @@ export interface Project {
 }
 
 export interface ContactFormData {
+  name: string;
   email: string;
+  message: string;
 }
